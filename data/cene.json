@@ -1,1 +1,133 @@
-[]
+[
+  {
+    "titolo": "cena",
+    "sconti": {
+      "antipasto": 0,
+      "primi": 0,
+      "secondi": 0,
+      "contorni": 0,
+      "pizza": 0,
+      "panini": 0,
+      "frutta": 0,
+      "acqua": 0,
+      "caffe": 0,
+      "bibite": 0,
+      "birra": 0,
+      "vino": 0,
+      "liquori": 0,
+      "menu": 0,
+      "coperto": 0,
+      "dolci": 0
+    },
+    "persone": [
+      {
+        "nome": "Fabrizio",
+        "antipasto": 2.5,
+        "primi": 0,
+        "secondi": 0,
+        "contorni": 0,
+        "pizza": 10,
+        "panini": 0,
+        "frutta": 0,
+        "acqua": 0,
+        "caffe": 0,
+        "bibite": 3.5,
+        "birra": 0,
+        "vino": 0,
+        "liquori": 0,
+        "menu": 0,
+        "coperto": 0,
+        "dolci": 0
+      },
+      {
+        "nome": "Filippo",
+        "antipasto": 2,
+        "primi": 0,
+        "secondi": 0,
+        "contorni": 0,
+        "pizza": 10,
+        "panini": 0,
+        "frutta": 0,
+        "acqua": 0,
+        "caffe": 0,
+        "bibite": 0,
+        "birra": 0,
+        "vino": 0,
+        "liquori": 0,
+        "menu": 0,
+        "coperto": 0,
+        "dolci": 0
+      },
+      {
+        "nome": "Flavio",
+        "antipasto": 0,
+        "primi": 0,
+        "secondi": 0,
+        "contorni": 0,
+        "pizza": 10,
+        "panini": 0,
+        "frutta": 0,
+        "acqua": 0,
+        "caffe": 0,
+        "bibite": 0,
+        "birra": 0,
+        "vino": 0,
+        "liquori": 0,
+        "menu": 0,
+        "coperto": 0,
+        "dolci": 0
+      },
+      {
+        "nome": "Lorenzo",
+        "antipasto": 2,
+        "primi": 18,
+        "secondi": 0,
+        "contorni": 0,
+        "pizza": 10,
+        "panini": 0,
+        "frutta": 0,
+        "acqua": 0,
+        "caffe": 0,
+        "bibite": 0,
+        "birra": 0,
+        "vino": 0,
+        "liquori": 0,
+        "menu": 0,
+        "coperto": 0,
+        "dolci": 5
+      }
+    ],
+    "speseCondivise": [
+      {
+        "descrizione": "acqua",
+        "tipo": "divisa",
+        "importo": 2.5,
+        "partecipanti": [
+          "Fabrizio",
+          "Filippo",
+          "Flavio",
+          "Lorenzo"
+        ],
+        "colonna": "acqua"
+      },
+      {
+        "descrizione": "coperto",
+        "tipo": "persona",
+        "importo": 2,
+        "partecipanti": [
+          "Fabrizio",
+          "Filippo",
+          "Flavio",
+          "Lorenzo"
+        ],
+        "colonna": "coperto"
+      }
+    ],
+    "pagatori": [
+      {
+        "nome": "Filippo",
+        "importo": 73.5
+      }
+    ]
+  }
+]
