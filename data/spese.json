@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "nome": "Fabrizio",
+    "descrizione": "Fiori martina meno parcheggio macchina",
+    "importo": 7.67,
+    "partecipanti": [
+      "Filippo"
+    ],
+    "gruppoId": "gmxky5fltqehpyl"
+  }
+]
