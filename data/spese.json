@@ -7,5 +7,17 @@
       "Filippo"
     ],
     "gruppoId": "gmxky5fltqehpyl"
+  },
+  {
+    "nome": "Filippo",
+    "descrizione": "benzina",
+    "importo": 7.75,
+    "partecipanti": [
+      "Fabrizio",
+      "Filippo",
+      "Flavio",
+      "Lorenzo"
+    ],
+    "gruppoId": "gmxlpo4sh4935mq"
   }
 ]
